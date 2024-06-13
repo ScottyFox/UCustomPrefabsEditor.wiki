@@ -18,7 +18,7 @@ Check in with your modding community for any additional information.
 
 # Using UCustomPrefabs
 
-## 1 ) Import UCustomPrefabs
+## 1) Import UCustomPrefabs
 
 In Unity Start by Importing [THIS PACKAGE PLACEHOLDER]
 
@@ -30,7 +30,7 @@ Press IMPORT
 
 And Verify there is a "UCustomPrefabs" folder
 
-## 2 ) Creating a Template Prefab
+## 2) Creating a Template Prefab
 
 Start by Creating a new Prefab
 
@@ -59,7 +59,7 @@ This allows individual parts to be loaded independently.
 
 At Runtime, Only children objects with "PrefabTemplate" will be considered.
 
-## 3 ) CustomActions
+## 3) CustomActions
 "CustomActions" are the name of the extra features you may want to include.
 
 **!!!IMPORTANT!!!**
@@ -86,7 +86,7 @@ For this example, I will show the **Content Warning** approach.
 
 It should look something like this.
 
-## 4 ) Creating a Model Rig
+## 4) Creating a Model Rig
 Now we can add in a model to use. 
 
 Preferably import a FBX and set it up for Humanoid. 
@@ -129,7 +129,7 @@ If everything went correctly, Your Console should look like this >
 
 If 0 or 1 "Bones" are attached, Check if your model is actually Humanoid, And has the Animator component in it already.
 
-## Building AssetBundle
+## 5) Building AssetBundle
 
 I included a little tool to help make the process easier.
 
@@ -151,7 +151,7 @@ Assets > Create > UCustomPrefabs > AssetBundleHelper
 
 ![](https://i.imgur.com/LxtGL2J.png)
 
-## Using In Game 
+## 6) Using In Game 
 
 Currently for Content Warning,
 
