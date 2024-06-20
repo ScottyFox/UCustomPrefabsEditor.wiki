@@ -31,7 +31,7 @@ Check in with your modding community for any additional information.
 
 ## 1) Import UCustomPrefabs
 
-In Unity Start by Importing [THIS PACKAGE PLACEHOLDER]
+In Unity Start by Importing your Game's Package : [[Packages Here]](https://github.com/ScottyFox/UCustomPrefabsEditor/releases/tag/v0.0.4a)
 
 ![](https://i.imgur.com/Mn4TRxw.png)
 
@@ -75,7 +75,7 @@ At Runtime, Only children objects with "PrefabTemplate" will be considered.
 
 **!!!IMPORTANT!!!**
 
-**If you are here for **Content Warning** You will have import the [Content Warning Package PLACEHOLDER] in-order to follow this EXAMPLE.**
+**If you are here for **Content Warning** You will need the [Content Warning](https://github.com/ScottyFox/UCustomPrefabsEditor/releases/download/v0.0.4a/UCustomPrefabsEditor_ContentWarning_0.0.4a.unitypackage) for this EXAMPLE.**
 
 **Otherwise, for any other Game check in with your modding community or any provided information in the main wiki page**
 
