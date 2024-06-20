@@ -6,7 +6,17 @@
 
 > Windows : You can find this from the Game Executable,
 
+![](https://i.imgur.com/k54BaEQ.png)
+
 > Properties > Details > File Version
+
+![](https://i.imgur.com/Rcng3xh.png)
+
+* !It's important that you try to use the same unity version of the Game *These versions are subject to change
+  * **Lethal Company** Uses 2022.3.9f1
+  * **Content Warning** Uses 2022.3.10f1
+  * **Bomb Rush Cyberfunk** Uses 2021.3.20f1
+  * **Valheim** Uses 2022.3.17f1
 
 ## New Project
 Once your Unity Editor is installed, Create a New Project
