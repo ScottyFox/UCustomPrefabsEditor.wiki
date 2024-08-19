@@ -140,7 +140,7 @@ If everything went correctly, Your Console should look like this >
 
 If 0 or 1 "Bones" are attached, Check if your model is actually Humanoid, And has the Animator component in it already.
 
-#4.2) Adding "Template"
+## 4.2) Adding A "Template"
 
 In order for UCustomPrefabs to recognize the template, you must then add the "Prefab Template" Component.
 
